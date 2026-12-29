@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Infinity Gym — Industrial Strength &amp; Conditioning Club</title>
+    <meta name="description" content="Infinity Gym is a fictional industrial fitness club concept featuring strength training, conditioning, boxing, mobility, and clear membership options.">
+    <meta name="theme-color" content="#0C0D0E">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Infinity Gym — Built for the Work">
+    <meta property="og:description" content="Strength training, conditioning, boxing, and mobility inside a focused industrial club concept.">
+    <meta property="og:image" content="Assets/06_Walkthrough/strength-close.webp">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preload" as="image" href="Assets/06_Walkthrough/strength-close.webp" fetchpriority="high">
+
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/sections.css">
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Infinity Gym (Concept Demo)",
+        "description": "A fictional static demonstration of an industrial fitness club website. No real business address, pricing, reviews, or credentials are represented."
+      }
+    </script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Sticky Header -->
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="#top" aria-label="Infinity Gym — back to top">
+          <span>INFINITY</span><span class="wordmark-accent">GYM</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#training">Training</a>
+          <a href="#facilities">Facilities</a>
+          <a href="#coaches">Coaches</a>
+          <a href="#membership">Membership</a>
+          <a href="#visit">Visit</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn-primary btn-compact header-cta" data-open-enquiry="Performance">Enquire</button>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Open navigation menu"
+          >
+            <span class="nav-toggle-bars" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Accessible Mobile Navigation Drawer -->
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile" hidden>
+      <a href="#training">Training</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#coaches">Coaches</a>
+      <a href="#membership">Membership</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn-primary" href="#membership">Explore Membership</a>
+    </nav>
+
+    <main id="main">
+      <!-- 1. 2.5D Scroll-Controlled Five-Scene Gym Walkthrough Hero -->
+      <section id="hero" aria-label="Infinity Gym walkthrough">
+        <div id="walkthrough" class="walkthrough">
+          <div class="walkthrough-stage" id="walkthrough-stage">
+            <div class="wt-scenes">
+              <!-- Scene 1: Strength Floor (prominent coach right, text left) -->
+              <article class="wt-scene wt-scene--strength wt-scene--left is-visible is-base" id="wt-scene-strength">
+                <div class="wt-scene-media">
+                  <img
+                    class="wt-scene-img"
+                    src="Assets/06_Walkthrough/strength-close.webp"
+                    alt="Illustrative strength coach standing beside loaded power racks and free weights"
+                    width="1672"
+                    height="941"
+                    fetchpriority="high"
+                    decoding="async"
+                  >
+                </div>
+                <div class="wt-scene-scrim" aria-hidden="true"></div>
+                <div class="wt-copy-wrap">
+                  <div class="wt-copy">
+                    <h1 class="wt-heading">
+                      <span class="sr-only">Infinity Gym — </span>
+                      BUILD <span class="wt-accent">STRENGTH.</span>
+                    </h1>
+                    <p class="wt-desc">Free weights, power racks and space for focused lifting.</p>
+                    <a class="btn btn-primary wt-mobile-cta" href="#membership">Explore Membership</a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Scene 2: Boxing Studio (coach left, text right) -->
+              <article class="wt-scene wt-scene--boxing wt-scene--right" id="wt-scene-boxing">
+                <div class="wt-scene-media">
+                  <img
+                    class="wt-scene-img"
+                    src="Assets/06_Walkthrough/boxing.webp"
+                    alt="Illustrative boxing coach wearing crimson gloves beside heavy bags and a training ring"
+                    width="1672"
+                    height="941"
+                    decoding="async"
+                  >
+                </div>
+                <div class="wt-scene-scrim" aria-hidden="true"></div>
+                <div class="wt-copy-wrap">
+                  <div class="wt-copy">
+                    <h2 class="wt-heading">
+                      FIND YOUR <span class="wt-accent">POWER.</span>
+                    </h2>
+                    <p class="wt-desc">Heavy bags, a dedicated ring, and technique work.</p>
+                    <a class="btn btn-primary wt-mobile-cta" href="#membership">Explore Membership</a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Scene 3: Conditioning Floor (coach right, text left) -->
+              <article class="wt-scene wt-scene--conditioning wt-scene--left" id="wt-scene-conditioning">
+                <div class="wt-scene-media">
+                  <img
+                    class="wt-scene-img"
+                    src="Assets/06_Walkthrough/conditioning.webp"
+                    alt="Illustrative conditioning coach beside air bikes, rowing machines, and daylight windows"
+                    width="1672"
+                    height="941"
+                    decoding="async"
+                  >
+                </div>
+                <div class="wt-scene-scrim" aria-hidden="true"></div>
+                <div class="wt-copy-wrap">
+                  <div class="wt-copy">
+                    <h2 class="wt-heading">
+                      MOVE WITH <span class="wt-accent">PURPOSE.</span>
+                    </h2>
+                    <p class="wt-desc">Air bikes, rowers and functional equipment.</p>
+                    <a class="btn btn-primary wt-mobile-cta" href="#membership">Explore Membership</a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Scene 4: Mobility & Recovery (coach left, text right) -->
+              <article class="wt-scene wt-scene--mobility wt-scene--right" id="wt-scene-mobility">
+                <div class="wt-scene-media">
+                  <img
+                    class="wt-scene-img"
+                    src="Assets/06_Walkthrough/mobility.webp"
+                    alt="Illustrative mobility coach demonstrating a stretch beside foam rollers and daylight windows"
+                    width="1672"
+                    height="941"
+                    decoding="async"
+                  >
+                </div>
+                <div class="wt-scene-scrim" aria-hidden="true"></div>
+                <div class="wt-copy-wrap">
+                  <div class="wt-copy">
+                    <h2 class="wt-heading">
+                      MOVE <span class="wt-accent">BETTER.</span>
+                    </h2>
+                    <p class="wt-desc">Space for movement preparation, mobility work and recovery.</p>
+                    <a class="btn btn-primary wt-mobile-cta" href="#membership">Explore Membership</a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Scene 5: Personal Coaching (trainer & member right, text left) -->
+              <article class="wt-scene wt-scene--coaching wt-scene--left" id="wt-scene-coaching">
+                <div class="wt-scene-media">
+                  <img
+                    class="wt-scene-img"
+                    src="Assets/06_Walkthrough/coaching.webp"
+                    alt="Illustrative personal trainer reviewing a training plan with a member beside steel rigs"
+                    width="1672"
+                    height="941"
+                    decoding="async"
+                  >
+                </div>
+                <div class="wt-scene-scrim" aria-hidden="true"></div>
+                <div class="wt-copy-wrap">
+                  <div class="wt-copy">
+                    <h2 class="wt-heading">
+                      TRAIN WITH <span class="wt-accent">GUIDANCE.</span>
+                    </h2>
+                    <p class="wt-desc">Individual guidance and structured training support.</p>
+                    <a class="btn btn-primary wt-mobile-cta" href="#membership">Explore Membership</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Compact accessible zone strip for mobile/tablet (no 5 stacked fullscreen panels) -->
+            <nav class="wt-mobile-strip" aria-label="Preview gym zones">
+              <button type="button" class="wt-mobile-pill" data-scene="strength" aria-current="true">Strength</button>
+              <button type="button" class="wt-mobile-pill" data-scene="boxing">Boxing</button>
+              <button type="button" class="wt-mobile-pill" data-scene="conditioning">Conditioning</button>
+              <button type="button" class="wt-mobile-pill" data-scene="mobility">Mobility</button>
+              <button type="button" class="wt-mobile-pill" data-scene="coaching">Coaching</button>
+            </nav>
+
+            <!-- Near-camera 16vw foreground structural column -->
+            <div class="wt-column" id="wt-column" aria-hidden="true"></div>
+
+            <!-- Stable persistent HUD: Scroll Cue + 5-Stage Progress Bar + Single Primary CTA + Skip Tour -->
+            <div class="wt-hud">
+              <div class="wt-hud-inner">
+                <div class="wt-hud-left">
+                  <p class="wt-scroll-hint" id="wt-scroll-hint">Scroll to walk through the gym</p>
+                  <nav class="wt-steps" aria-label="Gym walkthrough scenes">
+                    <button type="button" class="wt-step-btn" data-scene="strength" aria-label="Strength floor" aria-current="true">Strength</button>
+                    <span class="wt-connector" aria-hidden="true"><span class="wt-connector-fill" id="wt-conn-1"></span></span>
+                    <button type="button" class="wt-step-btn" data-scene="boxing" aria-label="Boxing studio">Boxing</button>
+                    <span class="wt-connector" aria-hidden="true"><span class="wt-connector-fill" id="wt-conn-2"></span></span>
+                    <button type="button" class="wt-step-btn" data-scene="conditioning" aria-label="Conditioning floor">Conditioning</button>
+                    <span class="wt-connector" aria-hidden="true"><span class="wt-connector-fill" id="wt-conn-3"></span></span>
+                    <button type="button" class="wt-step-btn" data-scene="mobility" aria-label="Mobility and recovery studio">Mobility</button>
+                    <span class="wt-connector" aria-hidden="true"><span class="wt-connector-fill" id="wt-conn-4"></span></span>
+                    <button type="button" class="wt-step-btn" data-scene="coaching" aria-label="Personal coaching">Coaching</button>
+                  </nav>
+                </div>
+                <div class="wt-hud-right">
+                  <a class="wt-skip" href="#overview">Skip Tour &darr;</a>
+                  <a class="btn btn-primary btn-compact" href="#membership">Explore Membership</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="post-hero-flow" id="overview">
+      <!-- Editorial Crimson Scroll-Linked Marquee -->
+      <section class="marquee-band" id="marquee-band" aria-label="Club disciplines">
+        <span class="sr-only" id="marquee-sr">STRENGTH TRAINING · BOXING · CONDITIONING · MOBILITY · PERSONAL COACHING</span>
+        <div class="marquee-track" id="marquee-track" aria-hidden="true"></div>
+      </section>
+
+      <!-- 2. Welcoming Club Introduction (Warm Neutral) -->
+      <section class="intro-band" aria-label="Club overview">
+        <div class="container intro-grid">
+          <p class="intro-statement" id="intro-statement" data-reveal>
+            Whether it is your first week in a gym or your fifth year under the bar, Infinity Gym brings clear coaching, calm floor space, and durable equipment together under one roof.
+          </p>
+          <ul class="intro-highlights" id="intro-highlights" data-reveal></ul>
+        </div>
+      </section>
+
+      <!-- 3. Connected Interactive Training Showcase (Warm Ivory) -->
+      <section class="training-section surface-ivory" id="training" aria-labelledby="training-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div class="section-header-copy">
+              <span class="section-accent-line" aria-hidden="true"></span>
+              <h2 class="section-heading" id="training-heading">Find the training that fits your goals.</h2>
+              <p class="section-lead">
+                Choose a discipline below to see what sessions include, who they suit best, and which equipment is waiting for you.
+              </p>
+              <div class="training-tags" id="training-tags" role="tablist" aria-label="Filter training disciplines"></div>
+            </div>
+          </div>
+
+          <div class="training-layout">
+            <div class="training-visual">
+              <div class="training-frame" id="training-frame">
+                <img
+                  id="training-feature-img"
+                  src="Assets/02_Training/strength.webp"
+                  alt="Athlete performing a loaded barbell back squat inside a black and red power rack"
+                  width="762"
+                  height="506"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <p class="training-frame-caption" id="training-feature-caption"></p>
+            </div>
+
+            <div class="training-list" id="training-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Facilities Walkthrough -->
+      <section class="facilities-section" id="facilities" aria-labelledby="facilities-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div class="section-header-copy">
+              <span class="section-accent-line" aria-hidden="true"></span>
+              <h2 class="section-heading" id="facilities-heading">Inside the club</h2>
+              <p class="section-lead">
+                Purpose-built zones with wide walkways, natural daylight, and clean sightlines. Shown as illustrative concept architecture.
+              </p>
+            </div>
+            <div class="tour-controls">
+              <button type="button" class="tour-btn tour-marquee-btn" id="tour-marquee-toggle" aria-pressed="false" aria-label="Pause gallery marquee">
+                Pause
+              </button>
+              <button type="button" class="tour-btn" id="tour-prev" aria-label="Previous facility">
+                <span aria-hidden="true">&larr;</span>
+              </button>
+              <button type="button" class="tour-btn" id="tour-next" aria-label="Next facility">
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tour-rail" id="tour-rail" tabindex="0" aria-label="Facility walkthrough gallery"></div>
+
+        <div class="container">
+          <div class="tour-deck">
+            <div class="tour-progress-track" aria-hidden="true">
+              <div class="tour-progress-fill" id="tour-progress-fill"></div>
+            </div>
+            <div class="tour-tabs" id="tour-tabs" role="group" aria-label="Select facility zone"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Coaches Section (Warm Ivory Editorial — 4 Equal-Height Cards) -->
+      <section class="coaches-section surface-ivory" id="coaches" aria-labelledby="coaches-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div class="section-header-copy">
+              <span class="section-accent-line" aria-hidden="true"></span>
+              <h2 class="section-heading" id="coaches-heading">Coaching team</h2>
+              <p class="section-lead">
+                Specialist roles covering barbell mechanics, conditioning output, boxing technique, and movement quality.
+              </p>
+            </div>
+            <p class="coaches-note">
+              Illustrative portraits shown by role only — no names or credentials are invented.
+            </p>
+          </div>
+
+          <div class="coaches-grid" id="coaches-grid"></div>
+        </div>
+      </section>
+
+      <!-- 5b. Member Experience — Human Storytelling (Warm Neutral) -->
+      <section class="experience-section surface-warm" id="experience" aria-labelledby="experience-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div class="section-header-copy">
+              <span class="section-accent-line" aria-hidden="true"></span>
+              <h2 class="section-heading" id="experience-heading">Built to feel welcoming from day one</h2>
+              <p class="section-lead">
+                You do not need to arrive experienced. Illustrative snapshots showing how guidance, small-group energy, and calm recovery space support everyday members.
+              </p>
+            </div>
+          </div>
+
+          <div class="experience-grid" id="experience-grid"></div>
+        </div>
+      </section>
+
+      <!-- 6. Membership — Warm Ivory w/ Dark Contrast Cards & 7-Row Subgrid -->
+      <section class="membership-section surface-ivory" id="membership" aria-labelledby="membership-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div class="section-header-copy">
+              <span class="section-accent-line" aria-hidden="true"></span>
+              <h2 class="section-heading" id="membership-heading">Membership options</h2>
+              <p class="section-lead">
+                Simple tiers across monthly, quarterly, half-yearly, and annual billing — matched to how independently or closely coached you want to train.
+              </p>
+            </div>
+            <div class="billing-tabs" id="billing-tabs" role="tablist" aria-label="Select billing cycle"></div>
+          </div>
+
+          <div class="membership-grid" id="membership-grid"></div>
+
+          <div class="membership-footer-bar">
+            <p class="membership-disclosure" id="membership-disclosure">
+              Illustrative demo prices. No payments or memberships are processed.
+            </p>
+            <button
+              type="button"
+              class="compare-toggle"
+              id="compare-toggle"
+              aria-expanded="false"
+              aria-controls="compare-wrap"
+            >
+              Compare all features +
+            </button>
+          </div>
+
+          <div class="compare-wrap" id="compare-wrap" hidden>
+            <table class="compare-table">
+              <caption class="sr-only">Comparison of Foundation, Performance, and Coaching memberships</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Feature</th>
+                  <th scope="col" id="compare-th-foundation">Foundation</th>
+                  <th scope="col" id="compare-th-performance">Performance</th>
+                  <th scope="col" id="compare-th-coaching">Coaching</th>
+                </tr>
+              </thead>
+              <tbody id="compare-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Enquiry & FAQ (Warm Neutral) -->
+      <section class="visit-section surface-warm" id="visit" aria-labelledby="visit-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div class="section-header-copy">
+              <span class="section-accent-line" aria-hidden="true"></span>
+              <h2 class="section-heading" id="visit-heading">Enquiry &amp; FAQ</h2>
+              <p class="section-lead">
+                Answers for first-time visitors, membership differences, and how enquiries work on this demonstration.
+              </p>
+            </div>
+          </div>
+
+          <div class="visit-grid">
+            <aside class="visit-enquiry-box" data-reveal>
+              <h3>Start an enquiry</h3>
+              <p>
+                Ask about starting as a beginner, comparing membership options, or scheduling a club walk-through. Your chosen plan is pre-selected in the form.
+              </p>
+              <button type="button" class="btn btn-primary btn-full" data-open-enquiry="Performance">
+                Make an enquiry
+              </button>
+              <div class="contact-channels" id="contact-channels" hidden></div>
+            </aside>
+
+            <div class="visit-faq" id="faq-list" data-reveal></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Full-Width Cinematic Closing Section -->
+      <section class="closing-section" id="closing" aria-labelledby="closing-heading">
+        <div class="closing-media" aria-hidden="true">
+          <img
+            src="Assets/05_Closing/closing-floor.webp"
+            alt=""
+            width="1344"
+            height="756"
+            loading="lazy"
+            decoding="async"
+          >
+        </div>
+        <div class="closing-scrim" aria-hidden="true"></div>
+        <div class="container closing-inner" data-reveal>
+          <h2 class="closing-headline" id="closing-heading">
+            Your next rep<br><span>starts here.</span>
+          </h2>
+          <p class="closing-copy">
+            Serious iron, disciplined space, and coaching focused on measurable progress.
+          </p>
+          <button type="button" class="btn btn-primary" data-open-enquiry="Performance">
+            Enquire now
+          </button>
+        </div>
+      </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container" data-reveal>
+        <div class="footer-grid">
+          <div>
+            <a class="wordmark" href="#top" aria-label="Infinity Gym — back to top">
+              <span>INFINITY</span><span class="wordmark-accent">GYM</span>
+            </a>
+            <p class="footer-tagline">
+              Industrial strength, conditioning, boxing, and mobility club concept built for demonstration purposes.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h2>Navigation</h2>
+            <ul class="footer-links">
+              <li><a href="#training">Training</a></li>
+              <li><a href="#facilities">Facilities</a></li>
+              <li><a href="#coaches">Coaches</a></li>
+              <li><a href="#membership">Membership</a></li>
+              <li><a href="#visit">Visit &amp; FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h2>Training</h2>
+            <ul class="footer-links">
+              <li><a href="#training" data-training-link="strength">Strength Training</a></li>
+              <li><a href="#training" data-training-link="conditioning">Conditioning</a></li>
+              <li><a href="#training" data-training-link="boxing">Boxing</a></li>
+              <li><a href="#training" data-training-link="mobility">Mobility &amp; Recovery</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h2>Membership</h2>
+            <ul class="footer-links">
+              <li><button type="button" class="footer-link-btn" data-open-enquiry="Foundation">Foundation</button></li>
+              <li><button type="button" class="footer-link-btn" data-open-enquiry="Performance">Performance</button></li>
+              <li><button type="button" class="footer-link-btn" data-open-enquiry="Coaching">Coaching</button></li>
+              <li><a href="#top">Back to top ↑</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>Fictional portfolio demo — illustrative INR rates shown; no real payments, contact details, or reviews are represented.</span>
+          <span>&copy; <span id="current-year">2026</span> Infinity Gym Concept</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Validated Demonstration Enquiry Dialog -->
+    <dialog class="demo-dialog" id="enquiry-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-inner">
+        <div class="dialog-header">
+          <h2 class="dialog-title" id="dialog-title"><span id="dialog-plan-name">Membership Enquiry</span></h2>
+          <button type="button" class="dialog-close" id="dialog-close" aria-label="Close enquiry dialog">&times;</button>
+        </div>
+
+        <p class="dialog-notice">
+          Demonstration form only: fields are validated locally in your browser, and no real enquiry is submitted without a configured backend service.
+        </p>
+
+        <form class="enquiry-form" id="enquiry-form" novalidate>
+          <div class="field">
+            <label for="enquiry-plan">Selected membership</label>
+            <select id="enquiry-plan" name="plan">
+              <option value="Foundation">Foundation</option>
+              <option value="Performance">Performance</option>
+              <option value="Coaching">Coaching</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="enquiry-name">Your name</label>
+            <input id="enquiry-name" name="name" type="text" autocomplete="name" placeholder="Your full name" aria-describedby="enquiry-name-error">
+            <p class="field-error" id="enquiry-name-error" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="enquiry-email">Email address</label>
+            <input id="enquiry-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="enquiry-email-error">
+            <p class="field-error" id="enquiry-email-error" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="enquiry-notes">Training goals (optional)</label>
+            <textarea id="enquiry-notes" name="notes" rows="3" placeholder="Tell us what you are focusing on"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Validate demo enquiry</button>
+
+          <p class="form-status" id="enquiry-status" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </dialog>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/hero.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
