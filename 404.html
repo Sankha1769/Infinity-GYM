@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page Not Found — Infinity Gym</title>
+    <meta name="description" content="The requested page could not be found on the Infinity Gym concept site.">
+    <meta name="theme-color" content="#0C0D0E">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/sections.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header is-solid">
+      <div class="header-inner">
+        <a class="wordmark" href="index.html" aria-label="Infinity Gym home">
+          <span>INFINITY</span><span class="wordmark-accent">GYM</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html#training">Training</a>
+          <a href="index.html#facilities">Facilities</a>
+          <a href="index.html#coaches">Coaches</a>
+          <a href="index.html#membership">Membership</a>
+          <a href="index.html#visit">Visit</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn-primary btn-compact header-cta" href="index.html#membership">Explore Plans</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="notfound-main">
+      <div class="container">
+        <p class="notfound-code" aria-hidden="true">404</p>
+        <h1 class="section-heading" style="margin-top: 0.75rem;">Page not found</h1>
+        <p class="section-lead">
+          That route does not exist on the Infinity Gym concept site. Return home to browse training, facilities, and membership options.
+        </p>
+        <div style="margin-top: 1.75rem;">
+          <a class="btn btn-primary" href="index.html">Back to Infinity Gym</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="padding-top: 0;">
+          <span>Fictional demonstration site — no real business details represented.</span>
+          <span>&copy; <span id="current-year">2026</span> Infinity Gym Concept</span>
+        </div>
+      </div>
+    </footer>
+    <script>
+      document.getElementById('current-year').textContent = String(new Date().getFullYear());
+    </script>
+  </body>
+</html>

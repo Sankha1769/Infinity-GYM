@@ -1,0 +1,171 @@
+{
+  "brand": "Infinity Gym",
+  "fictionalDemo": true,
+  "wordmark": "INFINITY GYM (HTML text only)",
+  "palette": {
+    "nearBlack": "#0C0D0E",
+    "charcoal": "#17191B",
+    "steel": "#282B2E",
+    "warmWhite": "#F3F1ED",
+    "crimson": "#C5172D",
+    "darkRed": "#8E1122"
+  },
+  "walkthrough": {
+    "manifest": "Assets/06_Walkthrough/scene-manifest.json",
+    "mode": "2.5D five-scene scroll-controlled photographic walkthrough",
+    "scenes": [
+      "Assets/06_Walkthrough/strength-close.webp",
+      "Assets/06_Walkthrough/boxing.webp",
+      "Assets/06_Walkthrough/conditioning.webp",
+      "Assets/06_Walkthrough/mobility.webp",
+      "Assets/06_Walkthrough/coaching.webp"
+    ],
+    "notes": "Five 1672x941 illustrative environments connected via four coordinated 16vw structural column-mask wipes textured from conditioning.webp left edge."
+  },
+  "hero": {
+    "posterDesktop": "Assets/01_Hero_Professional/hero-desktop.webp",
+    "posterMobile": "Assets/01_Hero_Professional/hero-mobile.webp",
+    "posterDesktopSize": {
+      "width": 1672,
+      "height": 941
+    },
+    "posterMobileSize": {
+      "width": 650,
+      "height": 940
+    },
+    "alt": "Female strength athlete wearing a black crew-neck T-shirt and full-length athletic pants preparing to deadlift a loaded barbell inside a dark industrial gym with crimson lighting",
+    "productionVideoReady": false,
+    "activeMode": "poster-fallback",
+    "motionMaster": null,
+    "notes": "Seven 1672x941 independent camera-angle reference stills and one 650x940 mobile crop. They are NOT synchronized continuous 360-degree footage and are NOT crossfaded as an orbit. Replace motionMaster with a verified 1920x1080+ single-take 24-30fps sequence (8-12s) when available.",
+    "storyboard": [
+      {
+        "progress": 0,
+        "role": "opening",
+        "path": "Assets/01_Hero_Professional/hero-desktop.webp",
+        "view": "Front, barbell height, athlete preparing to deadlift",
+        "copy": "BUILT."
+      },
+      {
+        "progress": 0.25,
+        "role": "reference",
+        "path": "Assets/01_Hero_Professional/storyboard/025-first-side.webp",
+        "view": "First side profile (~90 deg), athlete beginning lift",
+        "copy": "FOR STRENGTH."
+      },
+      {
+        "progress": 0.5,
+        "role": "reference",
+        "path": "Assets/01_Hero_Professional/storyboard/050-rear.webp",
+        "view": "Rear view (~180 deg), rising camera elevation",
+        "copy": "FOR POWER."
+      },
+      {
+        "progress": 0.75,
+        "role": "reference",
+        "path": "Assets/01_Hero_Professional/storyboard/075-opposite-side.webp",
+        "view": "Opposite side profile (~270 deg), lift completed",
+        "copy": "FOR DISCIPLINE."
+      },
+      {
+        "progress": 0.85,
+        "role": "reference",
+        "path": "Assets/01_Hero_Professional/storyboard/085-front-wide.webp",
+        "view": "Return to front wide full-body view",
+        "copy": "BUILT FOR THE WORK."
+      },
+      {
+        "progress": 0.9,
+        "role": "reference",
+        "path": "Assets/01_Hero_Professional/storyboard/090-front-medium.webp",
+        "view": "Medium approach toward upper body",
+        "copy": "BUILT FOR THE WORK."
+      },
+      {
+        "progress": 1,
+        "role": "reference",
+        "path": "Assets/01_Hero_Professional/storyboard/100-head-level.webp",
+        "view": "Centered head-level confident portrait",
+        "copy": "BUILT FOR THE WORK."
+      }
+    ]
+  },
+  "training": [
+    {
+      "path": "Assets/02_Training/strength.webp",
+      "alt": "Athlete holding a loaded barbell during a squat in a black and red rack"
+    },
+    {
+      "path": "Assets/02_Training/conditioning.webp",
+      "alt": "Athlete training on an air bike in a charcoal gym"
+    },
+    {
+      "path": "Assets/02_Training/boxing.webp",
+      "alt": "Boxer wearing crimson wraps striking a heavy bag"
+    },
+    {
+      "path": "Assets/02_Training/mobility.webp",
+      "alt": "Athlete stretching on the gym floor with a foam roller"
+    }
+  ],
+  "facilities": [
+    {
+      "path": "Assets/03_Facilities/free-weights.webp",
+      "alt": "Rows of power racks on a dark rubber free-weight floor"
+    },
+    {
+      "path": "Assets/03_Facilities/cardio.webp",
+      "alt": "Cardio machines in an industrial gym with tall windows"
+    },
+    {
+      "path": "Assets/03_Facilities/boxing-studio.webp",
+      "alt": "Heavy bags and a boxing ring with red ropes"
+    },
+    {
+      "path": "Assets/03_Facilities/equipment-detail.webp",
+      "alt": "Rows of dark hex dumbbells and black and red kettlebells"
+    },
+    {
+      "path": "Assets/03_Facilities/reception-concept.webp",
+      "alt": "Warm oak and concrete gym reception desk with dark steel lockers, hydration station, and daylight windows"
+    }
+  ],
+  "experience": [
+    {
+      "path": "Assets/07_Experience/beginner-onboarding.webp",
+      "alt": "Coach demonstrating a dumbbell goblet squat cue to a smiling first-time beginner in a sunlit gym"
+    },
+    {
+      "path": "Assets/07_Experience/group-community.webp",
+      "alt": "Small diverse group of everyday adults smiling during a guided kettlebell and mobility session"
+    },
+    {
+      "path": "Assets/07_Experience/recovery-mobility.webp",
+      "alt": "Two adult members stretching and foam rolling on black mats in a bright concrete corner with plants"
+    }
+  ],
+  "coaches": [
+    {
+      "path": "Assets/04_Coaches/strength-coach.webp",
+      "alt": "Illustrative strength coach with folded arms wearing a black shirt"
+    },
+    {
+      "path": "Assets/04_Coaches/conditioning-coach.webp",
+      "alt": "Illustrative conditioning coach holding a red towel"
+    },
+    {
+      "path": "Assets/04_Coaches/boxing-coach.webp",
+      "alt": "Illustrative boxing coach holding black and red gloves"
+    },
+    {
+      "path": "Assets/04_Coaches/mobility-coach.webp",
+      "alt": "Illustrative mobility coach in charcoal athletic clothing"
+    }
+  ],
+  "closing": {
+    "path": "Assets/05_Closing/closing-floor.webp",
+    "width": 1344,
+    "height": 756,
+    "alt": "Wide perspective of an industrial strength gym with matte black steel power racks, lifting platforms with faint chalk dust, cool linear overhead lights, and a restrained crimson light strip on the far concrete wall"
+  }
+}
