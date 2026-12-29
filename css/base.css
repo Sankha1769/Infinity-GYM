@@ -1,0 +1,305 @@
+/* ==========================================================================
+   Infinity Gym — Base Reset, 12-Column Grid, Typography & Primitives
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-primary);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.58;
+  scroll-padding-top: calc(var(--header-height) + 16px);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:focus-within {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-primary);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body.nav-open {
+  overflow: hidden;
+}
+
+/* Clip horizontal overflow strictly below the sticky walkthrough hero
+   so position: sticky never breaks in any browser engine. */
+.post-hero-flow {
+  overflow-x: clip;
+  position: relative;
+}
+
+img,
+picture,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration-color: rgba(243, 241, 237, 0.32);
+  text-underline-offset: 0.22em;
+  transition: color var(--t-fast) var(--ease-out),
+    text-decoration-color var(--t-fast) var(--ease-out);
+}
+
+a:hover {
+  text-decoration-color: var(--crimson);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--crimson-text);
+  outline-offset: 3px;
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 300;
+  padding: 0.75rem 1.15rem;
+  background: var(--crimson-cta);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  border: 1px solid var(--ink);
+  transform: translateY(-180%);
+  transition: transform var(--t-fast) var(--ease-out);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Layout & 12-column desktop grid */
+.container {
+  width: min(100%, var(--container-max));
+  margin-inline: auto;
+  padding-inline: var(--container-pad);
+}
+
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--grid-gap);
+}
+
+/* Typography — condensed display for major editorial headlines; sentence case by default */
+.section-heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-stretch: condensed;
+  font-size: var(--text-h2);
+  line-height: 1.02;
+  letter-spacing: -0.005em;
+  color: var(--ink);
+}
+
+.section-lead {
+  margin: 0.75rem 0 0;
+  max-width: 58ch;
+  font-size: var(--text-lead);
+  line-height: 1.6;
+  color: var(--ink-muted);
+}
+
+/* Light-surface helper tokens */
+.surface-ivory {
+  background-color: var(--ivory);
+  color: var(--ivory-ink);
+}
+
+.surface-warm {
+  background-color: var(--ivory-soft);
+  color: var(--ivory-ink);
+}
+
+.surface-ivory .section-heading,
+.surface-warm .section-heading {
+  color: var(--ivory-ink);
+}
+
+.surface-ivory .section-lead,
+.surface-warm .section-lead {
+  color: var(--ivory-muted);
+}
+
+.surface-ivory .section-accent-line,
+.surface-warm .section-accent-line {
+  background-color: var(--crimson);
+}
+
+.surface-ivory :focus-visible,
+.surface-warm :focus-visible {
+  outline-color: var(--crimson-on-ivory);
+}
+
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem 2.5rem;
+  margin-bottom: clamp(1.85rem, 3.5vw, 2.75rem);
+}
+
+.section-header-copy {
+  max-width: 44rem;
+}
+
+.section-accent-line {
+  display: block;
+  width: 36px;
+  height: 3px;
+  background-color: var(--crimson);
+  margin-bottom: 0.9rem;
+}
+
+/* Sharp commercial buttons — ≥46px touch targets */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 46px;
+  padding: 0.7rem 1.4rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1.1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--t-fast) var(--ease-out),
+    border-color var(--t-fast) var(--ease-out),
+    color var(--t-fast) var(--ease-out),
+    transform var(--t-fast) var(--ease-out);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background-color: var(--crimson-cta);
+  border-color: var(--crimson-cta);
+  color: var(--ink);
+}
+
+.btn-primary:hover {
+  background-color: var(--crimson-deep);
+  border-color: var(--crimson);
+  color: var(--ink);
+}
+
+.btn-secondary {
+  background-color: rgba(12, 13, 14, 0.7);
+  border-color: var(--border-strong);
+  color: var(--ink);
+}
+
+.btn-secondary:hover {
+  background-color: var(--surface);
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  border-color: var(--border-strong);
+  color: var(--ink);
+}
+
+.btn-ghost:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--crimson);
+  color: var(--ink);
+}
+
+.btn-compact {
+  min-height: 40px;
+  padding: 0.5rem 1rem;
+  font-size: 0.84rem;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+@media (max-width: 420px) {
+  .btn {
+    white-space: normal;
+    text-align: center;
+    padding-inline: 1rem;
+  }
+}
+
+/* Purposeful scroll reveal utilities (motion-safe opt-in via JS) */
+.js-motion [data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 480ms var(--ease-out),
+    transform 560ms var(--ease-power);
+}
+
+.js-motion [data-reveal].is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js-motion [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

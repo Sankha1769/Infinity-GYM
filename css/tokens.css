@@ -1,0 +1,83 @@
+/* ==========================================================================
+   Infinity Gym — Design Tokens
+   Flexible 60–30–10 commercial palette:
+     ~60% Warm ivory & light neutral surfaces (#F3F1ED / #EAE6DF)
+     ~30% Carbon black & charcoal contrast surfaces (#0C0D0E / #17191B)
+     ~10% Crimson brand accents (#C5172D / #9E1224 / #B01327)
+   Contrast verified for WCAG AA/AAA across light and dark surfaces.
+   ========================================================================== */
+
+:root {
+  /* Dark contrast surfaces (Header, Hero, Facilities, Membership cards, Footer) */
+  --bg-primary: #0c0d0e;       /* Carbon black */
+  --bg-secondary: #17191b;     /* Charcoal elevated ground */
+  --surface: #282b2e;          /* Dark surface / borders */
+  --surface-hover: #32363a;    /* Subtle raised hover */
+  --steel: #85888b;            /* Brushed steel metallic accent */
+  --steel-rule: rgba(133, 136, 139, 0.28);
+  --border: #282b2e;
+  --border-strong: #45494e;
+
+  /* Light & warm neutral surfaces (Intro, Training, Coaches, Experience, Membership, FAQ) */
+  --ivory: #f3f1ed;            /* Primary warm ivory */
+  --ivory-soft: #eae6df;       /* Alternating warm neutral ground */
+  --ivory-card: #faf9f6;       /* Subtle elevated light card */
+  --ivory-rule: #d0cbc2;       /* Warm neutral hairline border */
+  --ivory-rule-strong: #b8b1a5;
+  --ivory-ink: #0c0d0e;        /* 17.2:1 on --ivory, 15.6:1 on --ivory-soft */
+  --ivory-muted: #383b3f;      /*  9.5:1 on --ivory,  9.1:1 on --ivory-soft */
+  --ivory-soft-ink: #4e5257;   /*  6.8:1 on --ivory,  6.5:1 on --ivory-soft */
+  --crimson-on-ivory: #9e1224; /*  7.26:1 on --ivory */
+
+  /* Ink on dark surfaces */
+  --ink: #f3f1ed;              /* 17.24:1 on --bg-primary, 15.63:1 on --bg-secondary */
+  --ink-muted: #b0b4ba;        /*  9.30:1 on --bg-primary,  8.44:1 on --bg-secondary */
+  --ink-soft: #969ba2;         /*  6.85:1 on --bg-primary */
+
+  /* Crimson brand accent (~10%) */
+  --crimson: #c5172d;          /* Brand wordmark, borders, marquee */
+  --crimson-bright: #e02038;   /* Display accent on dark grounds */
+  --crimson-cta: #b01327;      /* Button fill: 6.27:1 w/ --ink */
+  --crimson-deep: #8e1122;     /* Hover/pressed fill: 8.26:1 w/ --ink */
+  --crimson-text: #f25769;     /* Accessible small text on dark: 5.88:1 */
+
+  /* Typography — condensed display for major headlines, clean sans for UI/body */
+  --font-display: 'Bahnschrift', 'DIN Condensed', 'Franklin Gothic Medium', 'Arial Narrow', sans-serif;
+  --font-body: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  --text-hero: clamp(2.6rem, 6vw, 5.5rem);
+  --text-h2: clamp(1.95rem, 3.6vw, 3.1rem);
+  --text-h3: clamp(1.22rem, 1.8vw, 1.55rem);
+  --text-lead: clamp(1rem, 1.22vw, 1.12rem);
+  --text-body: 1rem;
+  --text-sm: 0.92rem;
+  --text-xs: 0.82rem;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --section-py: clamp(3.5rem, 6vw, 5.5rem);
+
+  /* Layout & 12-column grid */
+  --container-max: 1320px;
+  --container-pad: clamp(1.1rem, 3.5vw, 2.75rem);
+  --grid-gap: clamp(1rem, 2vw, 1.75rem);
+  --header-height: 72px;
+
+  /* Borders & radii */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-power: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 160ms;
+  --t-med: 280ms;
+  --t-slow: 560ms;
+}

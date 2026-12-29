@@ -1,0 +1,94 @@
+{
+  "version": 2,
+  "mode": "scroll-photographic-walkthrough",
+  "referenceViewport": { "width": 1600, "height": 900 },
+  "scenes": [
+    {
+      "id": "strength",
+      "image": "strength-close.webp",
+      "width": 1672,
+      "height": 941,
+      "label": "Strength",
+      "ariaLabel": "Strength floor",
+      "heading": ["BUILD", "STRENGTH."],
+      "copy": "Free weights, power racks and space for focused lifting.",
+      "alt": "Illustrative strength coach standing beside loaded power racks and free weights",
+      "textSide": "left",
+      "focus": [0.74, 0.08],
+      "zoom": [1, 1.045],
+      "stable": [0, 0.155]
+    },
+    {
+      "id": "boxing",
+      "image": "boxing.webp",
+      "width": 1672,
+      "height": 941,
+      "label": "Boxing",
+      "ariaLabel": "Boxing studio",
+      "heading": ["FIND YOUR", "POWER."],
+      "copy": "Heavy bags, a dedicated ring, and technique work.",
+      "alt": "Illustrative boxing coach wearing crimson gloves beside heavy bags and a training ring",
+      "textSide": "right",
+      "focus": [0.36, 0.14],
+      "zoom": [1, 1.07],
+      "stable": [0.21, 0.355]
+    },
+    {
+      "id": "conditioning",
+      "image": "conditioning.webp",
+      "width": 1672,
+      "height": 941,
+      "label": "Conditioning",
+      "ariaLabel": "Conditioning floor",
+      "heading": ["MOVE WITH", "PURPOSE."],
+      "copy": "Air bikes, rowers and functional equipment.",
+      "alt": "Illustrative conditioning coach beside air bikes, rowing machines, and daylight windows",
+      "textSide": "left",
+      "focus": [0.6, 0.04],
+      "zoom": [1, 1.055],
+      "stable": [0.41, 0.555]
+    },
+    {
+      "id": "mobility",
+      "image": "mobility.webp",
+      "width": 1672,
+      "height": 941,
+      "label": "Mobility",
+      "ariaLabel": "Mobility and recovery studio",
+      "heading": ["MOVE", "BETTER."],
+      "copy": "Space for movement preparation, mobility work and recovery.",
+      "alt": "Illustrative mobility coach demonstrating a stretch beside foam rollers and daylight windows",
+      "textSide": "right",
+      "focus": [0.24, 0.08],
+      "zoom": [1, 1.055],
+      "stable": [0.61, 0.755]
+    },
+    {
+      "id": "coaching",
+      "image": "coaching.webp",
+      "width": 1672,
+      "height": 941,
+      "label": "Coaching",
+      "ariaLabel": "Personal coaching",
+      "heading": ["TRAIN WITH", "GUIDANCE."],
+      "copy": "Individual guidance and structured training support.",
+      "alt": "Illustrative personal trainer reviewing a training plan with a member beside steel rigs",
+      "textSide": "left",
+      "focus": [0.7, 0.08],
+      "zoom": [1, 1.045],
+      "stable": [0.81, 1]
+    }
+  ],
+  "transitionRanges": [
+    [0.155, 0.21],
+    [0.355, 0.41],
+    [0.555, 0.61],
+    [0.755, 0.81]
+  ],
+  "transition": {
+    "type": "coordinated-16vw-structural-column-mask",
+    "sourceImage": "conditioning.webp",
+    "sourceNormalizedCrop": { "x": 0, "y": 0, "width": 0.1, "height": 1 }
+  },
+  "limitations": "Five independent illustrative photographs connected via a 2.5D coordinated column-mask transition. Not live-action footage or a true navigable 3D environment."
+}
