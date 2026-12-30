@@ -2,19 +2,35 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Infinity Gym — Industrial Strength &amp; Conditioning Club</title>
     <meta name="description" content="Infinity Gym is a fictional industrial fitness club concept featuring strength training, conditioning, boxing, mobility, and clear membership options.">
     <meta name="theme-color" content="#0C0D0E">
+    <link rel="canonical" href="https://sankha1769.github.io/Infinity-GYM/">
 
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sankha1769.github.io/Infinity-GYM/">
     <meta property="og:title" content="Infinity Gym — Built for the Work">
     <meta property="og:description" content="Strength training, conditioning, boxing, and mobility inside a focused industrial club concept.">
-    <meta property="og:image" content="Assets/06_Walkthrough/strength-close.webp">
+    <meta property="og:image" content="https://sankha1769.github.io/Infinity-GYM/Assets/06_Walkthrough/strength-close.webp">
+    <meta property="og:image:width" content="1672">
+    <meta property="og:image:height" content="941">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Infinity Gym — Built for the Work">
+    <meta name="twitter:description" content="Strength training, conditioning, boxing, and mobility inside a focused industrial club concept.">
+    <meta name="twitter:image" content="https://sankha1769.github.io/Infinity-GYM/Assets/06_Walkthrough/strength-close.webp">
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="preload" as="image" href="Assets/06_Walkthrough/strength-close.webp" fetchpriority="high">
+    <link rel="preload" as="font" type="font/woff2" href="fonts/oswald-var-latin.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="fonts/inter-var-latin.woff2" crossorigin>
+    <link
+      rel="preload"
+      as="image"
+      href="Assets/06_Walkthrough/strength-close.webp"
+      imagesrcset="Assets/06_Walkthrough/strength-close-800.webp 800w, Assets/06_Walkthrough/strength-close.webp 1672w"
+      imagesizes="100vw"
+      fetchpriority="high"
+    >
 
     <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/base.css">
@@ -26,7 +42,8 @@
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "Infinity Gym (Concept Demo)",
-        "description": "A fictional static demonstration of an industrial fitness club website. No real business address, pricing, reviews, or credentials are represented."
+        "url": "https://sankha1769.github.io/Infinity-GYM/",
+        "description": "A fictional static demonstration of an industrial fitness club website. No real business address, contact details, reviews, or credentials are represented."
       }
     </script>
   </head>
@@ -73,8 +90,8 @@
       <a href="#facilities">Facilities</a>
       <a href="#coaches">Coaches</a>
       <a href="#membership">Membership</a>
-      <a href="#visit">Visit</a>
-      <a class="btn btn-primary" href="#membership">Explore Membership</a>
+      <a href="#visit">Visit &amp; FAQ</a>
+      <button type="button" class="btn btn-primary" data-open-enquiry="Performance">Start an enquiry</button>
     </nav>
 
     <main id="main">
@@ -89,6 +106,8 @@
                   <img
                     class="wt-scene-img"
                     src="Assets/06_Walkthrough/strength-close.webp"
+                    srcset="Assets/06_Walkthrough/strength-close-800.webp 800w, Assets/06_Walkthrough/strength-close.webp 1672w"
+                    sizes="100vw"
                     alt="Illustrative strength coach standing beside loaded power racks and free weights"
                     width="1672"
                     height="941"
@@ -115,9 +134,12 @@
                   <img
                     class="wt-scene-img"
                     src="Assets/06_Walkthrough/boxing.webp"
+                    srcset="Assets/06_Walkthrough/boxing-800.webp 800w, Assets/06_Walkthrough/boxing.webp 1672w"
+                    sizes="100vw"
                     alt="Illustrative boxing coach wearing crimson gloves beside heavy bags and a training ring"
                     width="1672"
                     height="941"
+                    loading="lazy"
                     decoding="async"
                   >
                 </div>
@@ -139,9 +161,12 @@
                   <img
                     class="wt-scene-img"
                     src="Assets/06_Walkthrough/conditioning.webp"
+                    srcset="Assets/06_Walkthrough/conditioning-800.webp 800w, Assets/06_Walkthrough/conditioning.webp 1672w"
+                    sizes="100vw"
                     alt="Illustrative conditioning coach beside air bikes, rowing machines, and daylight windows"
                     width="1672"
                     height="941"
+                    loading="lazy"
                     decoding="async"
                   >
                 </div>
@@ -163,9 +188,12 @@
                   <img
                     class="wt-scene-img"
                     src="Assets/06_Walkthrough/mobility.webp"
+                    srcset="Assets/06_Walkthrough/mobility-800.webp 800w, Assets/06_Walkthrough/mobility.webp 1672w"
+                    sizes="100vw"
                     alt="Illustrative mobility coach demonstrating a stretch beside foam rollers and daylight windows"
                     width="1672"
                     height="941"
+                    loading="lazy"
                     decoding="async"
                   >
                 </div>
@@ -187,9 +215,12 @@
                   <img
                     class="wt-scene-img"
                     src="Assets/06_Walkthrough/coaching.webp"
+                    srcset="Assets/06_Walkthrough/coaching-800.webp 800w, Assets/06_Walkthrough/coaching.webp 1672w"
+                    sizes="100vw"
                     alt="Illustrative personal trainer reviewing a training plan with a member beside steel rigs"
                     width="1672"
                     height="941"
+                    loading="lazy"
                     decoding="async"
                   >
                 </div>
@@ -224,15 +255,15 @@
                 <div class="wt-hud-left">
                   <p class="wt-scroll-hint" id="wt-scroll-hint">Scroll to walk through the gym</p>
                   <nav class="wt-steps" aria-label="Gym walkthrough scenes">
-                    <button type="button" class="wt-step-btn" data-scene="strength" aria-label="Strength floor" aria-current="true">Strength</button>
+                    <button type="button" class="wt-step-btn" data-scene="strength" aria-current="true">Strength</button>
                     <span class="wt-connector" aria-hidden="true"><span class="wt-connector-fill" id="wt-conn-1"></span></span>
-                    <button type="button" class="wt-step-btn" data-scene="boxing" aria-label="Boxing studio">Boxing</button>
+                    <button type="button" class="wt-step-btn" data-scene="boxing">Boxing</button>
                     <span class="wt-connector" aria-hidden="true"><span class="wt-connector-fill" id="wt-conn-2"></span></span>
-                    <button type="button" class="wt-step-btn" data-scene="conditioning" aria-label="Conditioning floor">Conditioning</button>
+                    <button type="button" class="wt-step-btn" data-scene="conditioning">Conditioning</button>
                     <span class="wt-connector" aria-hidden="true"><span class="wt-connector-fill" id="wt-conn-3"></span></span>
-                    <button type="button" class="wt-step-btn" data-scene="mobility" aria-label="Mobility and recovery studio">Mobility</button>
+                    <button type="button" class="wt-step-btn" data-scene="mobility">Mobility</button>
                     <span class="wt-connector" aria-hidden="true"><span class="wt-connector-fill" id="wt-conn-4"></span></span>
-                    <button type="button" class="wt-step-btn" data-scene="coaching" aria-label="Personal coaching">Coaching</button>
+                    <button type="button" class="wt-step-btn" data-scene="coaching">Coaching</button>
                   </nav>
                 </div>
                 <div class="wt-hud-right">
@@ -309,7 +340,7 @@
               </p>
             </div>
             <div class="tour-controls">
-              <button type="button" class="tour-btn tour-marquee-btn" id="tour-marquee-toggle" aria-pressed="false" aria-label="Pause gallery marquee">
+              <button type="button" class="tour-btn tour-marquee-btn" id="tour-marquee-toggle" aria-pressed="false">
                 Pause
               </button>
               <button type="button" class="tour-btn" id="tour-prev" aria-label="Previous facility">
@@ -454,6 +485,8 @@
         <div class="closing-media" aria-hidden="true">
           <img
             src="Assets/05_Closing/closing-floor.webp"
+            srcset="Assets/05_Closing/closing-floor-800.webp 800w, Assets/05_Closing/closing-floor.webp 1344w"
+            sizes="100vw"
             alt=""
             width="1344"
             height="756"
