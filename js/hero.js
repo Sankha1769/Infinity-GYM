@@ -60,13 +60,14 @@
     bindScenes();
     if (!scenes.length) return;
 
-    // Eagerly decode offscreen images after first paint unless user requested Save-Data
     var saveData = navigator.connection && navigator.connection.saveData;
-    if (!saveData) {
+    var mobileMqInit = window.matchMedia('(max-width: 900px)');
+    if (!saveData && !mobileMqInit.matches) {
       scenes.slice(1).forEach(function (s, idx) {
         var img = s.el.querySelector('img');
         if (!img) return;
         window.setTimeout(function () {
+          img.loading = 'eager';
           if (img.decode) img.decode().catch(function () {});
         }, 120 + idx * 80);
       });
@@ -113,8 +114,14 @@
         else btn.removeAttribute('aria-current');
       });
       mobilePills.forEach(function (btn) {
-        if (btn.getAttribute('data-scene') === id) btn.setAttribute('aria-current', 'true');
-        else btn.removeAttribute('aria-current');
+        if (btn.getAttribute('data-scene') === id) {
+          btn.setAttribute('aria-current', 'true');
+          if (!pinned && btn.scrollIntoView) {
+            try { btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); } catch (e) {}
+          }
+        } else {
+          btn.removeAttribute('aria-current');
+        }
       });
     }
 
@@ -293,6 +300,28 @@
         jumpToScene(btn.getAttribute('data-scene'));
       });
     });
+
+    // Touch swipe left/right between all 5 hero scenes on mobile/tablet
+    var touchStartX = null;
+    var scenesWrap = stage.querySelector('.wt-scenes');
+    if (scenesWrap) {
+      scenesWrap.addEventListener('touchstart', function (e) {
+        if (pinned || !e.changedTouches || !e.changedTouches.length) return;
+        touchStartX = e.changedTouches[0].clientX;
+      }, { passive: true });
+      scenesWrap.addEventListener('touchend', function (e) {
+        if (pinned || touchStartX === null || !e.changedTouches || !e.changedTouches.length) return;
+        var dx = e.changedTouches[0].clientX - touchStartX;
+        touchStartX = null;
+        if (Math.abs(dx) < 42) return;
+        var curIdx = scenes.findIndex(function (s) { return s.cfg.id === staticSceneId; });
+        if (curIdx < 0) curIdx = 0;
+        var nextIdx = dx < 0
+          ? (curIdx + 1) % scenes.length
+          : (curIdx - 1 + scenes.length) % scenes.length;
+        jumpToScene(scenes[nextIdx].cfg.id);
+      }, { passive: true });
+    }
 
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(

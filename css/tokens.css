@@ -7,6 +7,23 @@
    Contrast verified for WCAG AA/AAA across light and dark surfaces.
    ========================================================================== */
 
+/* Self-hosted SIL OFL variable WOFF2 fonts (consistent across OSes, zero external CDN) */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+  src: url('../fonts/oswald-var-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../fonts/inter-var-latin.woff2') format('woff2');
+}
+
 :root {
   /* Dark contrast surfaces (Header, Hero, Facilities, Membership cards, Footer) */
   --bg-primary: #0c0d0e;       /* Carbon black */
@@ -41,9 +58,9 @@
   --crimson-deep: #8e1122;     /* Hover/pressed fill: 8.26:1 w/ --ink */
   --crimson-text: #f25769;     /* Accessible small text on dark: 5.88:1 */
 
-  /* Typography — condensed display for major headlines, clean sans for UI/body */
-  --font-display: 'Bahnschrift', 'DIN Condensed', 'Franklin Gothic Medium', 'Arial Narrow', sans-serif;
-  --font-body: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  /* Typography — self-hosted Oswald condensed display + Inter readable sans body */
+  --font-display: 'Oswald', 'Bahnschrift', 'DIN Condensed', 'Arial Narrow', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
 
   --text-hero: clamp(2.6rem, 6vw, 5.5rem);
   --text-h2: clamp(1.95rem, 3.6vw, 3.1rem);

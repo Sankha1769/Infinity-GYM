@@ -192,7 +192,8 @@ button {
 }
 
 .section-header-copy {
-  max-width: 44rem;
+  min-width: 0;
+  max-width: min(100%, 44rem);
 }
 
 .section-accent-line {

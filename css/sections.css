@@ -471,10 +471,49 @@
   }
   .training-list {
     grid-column: auto;
+    border-top: 0;
+  }
+  /* Single intuitive mobile selector: hide redundant accordion headers,
+     let .training-tags switch the ONE active programme panel cleanly! */
+  .training-trigger {
+    display: none;
+  }
+  .training-item {
+    border-bottom: 0;
+  }
+  .training-panel {
+    padding: 0;
+  }
+  .training-mobile-title {
+    display: block;
+    margin: 0 0 0.25rem;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.45rem;
+    color: var(--ivory-ink);
   }
   .training-mobile-img {
     display: block;
   }
+  .training-tags {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    min-width: 0;
+    padding-bottom: 0.25rem;
+    scrollbar-width: none;
+  }
+  .training-tags::-webkit-scrollbar {
+    display: none;
+  }
+  .training-tag {
+    flex-shrink: 0;
+    min-height: 44px;
+  }
+}
+
+.training-mobile-title {
+  display: none;
 }
 
 /* --------------------------------------------------------------------------
@@ -529,6 +568,8 @@
   padding-block: 0.25rem 0.5rem;
   scrollbar-width: none;
   -ms-overflow-style: none;
+  /* Align first card cleanly with the page container left gutter */
+  --tour-gutter: max(var(--container-pad), calc((100% - var(--container-max)) / 2 + var(--container-pad)));
 }
 
 .tour-rail::-webkit-scrollbar {
@@ -538,16 +579,42 @@
 .tour-rail.is-manual {
   overflow-x: auto;
   scroll-snap-type: x mandatory;
-  scroll-padding-inline: var(--container-pad);
-  padding-inline: var(--container-pad);
+  scroll-padding-inline: var(--tour-gutter);
+  padding-inline: var(--tour-gutter);
 }
 
 .tour-marquee-track {
   display: flex;
   gap: 0;
   width: max-content;
+  margin-left: var(--tour-gutter);
   will-change: transform;
-  animation: facilitiesMarquee 48s linear infinite;
+  animation: facilitiesMarquee 52s linear infinite;
+}
+
+.tour-rail.is-manual .tour-marquee-track {
+  margin-left: 0;
+}
+
+@media (max-width: 900px) {
+  .tour-rail {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--container-pad);
+    padding-inline: var(--container-pad);
+  }
+  .tour-marquee-track {
+    animation: none !important;
+    transform: none !important;
+    margin-left: 0;
+  }
+  .tour-marquee-set--clone,
+  .tour-marquee-btn {
+    display: none;
+  }
+  .tour-slide {
+    flex: 0 0 min(86vw, 420px);
+  }
 }
 
 .tour-marquee-set {
@@ -944,7 +1011,7 @@
   overflow: hidden;
   display: grid;
   grid-template-rows: auto auto auto auto auto 1fr auto;
-  padding: clamp(1.65rem, 2.8vw, 2.25rem);
+  padding: clamp(1.35rem, 2.2vw, 1.85rem);
   background-color: var(--bg-primary);
   border: 1px solid var(--bg-secondary);
   border-top: 3px solid var(--steel);
@@ -1027,23 +1094,23 @@
 }
 
 .plan-desc {
-  margin: 0.85rem 0 1.25rem;
-  padding-bottom: 1.15rem;
+  margin: 0.7rem 0 1rem;
+  padding-bottom: 0.9rem;
   border-bottom: 1px solid var(--border);
-  font-size: 0.94rem;
-  line-height: 1.6;
+  font-size: 0.92rem;
+  line-height: 1.54;
   color: var(--ink-muted);
 }
 
 .plan-features {
-  margin: 0 0 1.75rem;
+  margin: 0 0 1.25rem;
   padding: 0;
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 0.68rem;
-  font-size: 0.94rem;
-  line-height: 1.48;
+  gap: 0.52rem;
+  font-size: 0.92rem;
+  line-height: 1.44;
   color: var(--ink);
   align-self: start;
 }
@@ -1157,6 +1224,26 @@
 
 .compare-no {
   color: #8a8e94;
+}
+
+@media (max-width: 640px) {
+  .compare-table {
+    font-size: 0.78rem;
+  }
+  .compare-table th,
+  .compare-table td {
+    padding: 0.65rem 0.45rem;
+  }
+  .compare-table thead th {
+    font-size: 0.82rem;
+  }
+  .compare-price-sub {
+    font-size: 0.68rem;
+  }
+  .compare-table th:not(:first-child),
+  .compare-table td:not(:first-child) {
+    width: 21%;
+  }
 }
 
 @media (max-width: 960px) {

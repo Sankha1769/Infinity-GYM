@@ -226,6 +226,7 @@
               loading: 'lazy',
               decoding: 'async',
             }),
+            h('h3', { className: 'training-mobile-title', text: item.title }),
             h('p', { className: 'training-panel-desc', text: item.description }),
             item.suitableFor
               ? h('p', { className: 'training-suitable' }, [
@@ -311,14 +312,26 @@
 
     var slides = Array.prototype.slice.call(primarySet.querySelectorAll('.tour-slide'));
     var current = 0;
-    var manualMode = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var userPaused = false;
+    var manualMode = window.matchMedia('(prefers-reduced-motion: reduce), (max-width: 900px)').matches;
     if (manualMode) rail.classList.add('is-manual');
+
+    window.addEventListener('resize', function () {
+      var forceManual = window.matchMedia('(prefers-reduced-motion: reduce), (max-width: 900px)').matches;
+      if (forceManual || userPaused) {
+        manualMode = true;
+        rail.classList.add('is-manual');
+      } else {
+        manualMode = false;
+        rail.scrollLeft = 0;
+        rail.classList.remove('is-manual', 'is-paused');
+      }
+    }, { passive: true });
 
     function setToggleState(paused) {
       if (!toggleBtn) return;
       toggleBtn.setAttribute('aria-pressed', String(paused));
       toggleBtn.textContent = paused ? 'Play' : 'Pause';
-      toggleBtn.setAttribute('aria-label', paused ? 'Resume gallery marquee' : 'Pause gallery marquee');
     }
 
     function setActive(idx) {
@@ -352,8 +365,8 @@
 
     if (toggleBtn) {
       toggleBtn.addEventListener('click', function () {
-        var nowPaused = toggleBtn.getAttribute('aria-pressed') !== 'true';
-        if (nowPaused) {
+        userPaused = toggleBtn.getAttribute('aria-pressed') !== 'true';
+        if (userPaused) {
           manualMode = true;
           rail.classList.add('is-manual', 'is-paused');
           setToggleState(true);
@@ -751,14 +764,28 @@
       toggle.focus();
     });
 
-    drawer.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function () { setOpen(false); });
+    drawer.querySelectorAll('a, button').forEach(function (el) {
+      el.addEventListener('click', function () { setOpen(false); });
     });
 
+    // Basic keyboard focus trap while mobile drawer is open
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      if (toggle.getAttribute('aria-expanded') !== 'true') return;
+      if (e.key === 'Escape') {
         setOpen(false);
         toggle.focus();
+      } else if (e.key === 'Tab') {
+        var focusable = Array.prototype.slice.call(drawer.querySelectorAll('a, button'));
+        if (!focusable.length) return;
+        var first = focusable[0];
+        var last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
       }
     });
 
